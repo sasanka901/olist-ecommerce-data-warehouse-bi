@@ -1,2 +1,2 @@
-# olist-ecommerce-data-warehouse-bi
-An end-to-end Data Warehousing and Business Intelligence solution using Olist E-commerce datasets, featuring ETL pipelines, dimensional modelling, SQL-based data marts, OLAP analytics, and interactive Power BI dashboards.
+# Olist E-Commerce Data Warehouse & Business Intelligence System
+An end-to-end Data Warehousing and Business Intelligence (DWBI) project built with **Microsoft SQL Server, SQL Server Integration Services (SSIS), Python, and Microsoft Power BI**. The solution integrates the Olist Brazilian E-Commerce dataset, profiles and transforms source data, loads a dimensional data warehouse, exposes analytical data-mart views, and presents sales and operational performance through an interactive Power BI report.
